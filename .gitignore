@@ -4,3 +4,4 @@ signal_handler
 f1
 f2
 pipe
+fifo
